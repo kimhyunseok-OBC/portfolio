@@ -11,3 +11,8 @@ Principles of Accounting, KAIST (Fall 2026) — principal author, team of 2
 
 ## Competitive Programming
 - solved.ac: Diamond V, top 1% — https://solved.ac/profile/user8128
+
+## Copyright
+© 2026 Hyunseok Kim. All rights reserved.
+These materials are shared for viewing only. No permission is granted to copy,
+modify, or redistribute them, in whole or in part, without written consent.
