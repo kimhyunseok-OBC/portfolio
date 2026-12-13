@@ -1,6 +1,6 @@
 # Hyunseok Kim — Portfolio
 
-Mathematics & Business and Technology Management, KAIST
+Business & Technology Management and Mathematical Science, KAIST
 
 ## Reports
 
