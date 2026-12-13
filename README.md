@@ -8,7 +8,7 @@ Business & Technology Management and Mathematical Science, KAIST
 
 #### Eli Lilly vs. Pfizer: Strategy and Financial Statements, FY2016–FY2025
 *Principles of Accounting, KAIST · Fall 2026* — principal author, team of 2
-- [Report (PDF, 28 pages)](reports/finance/eli-lilly-pfizer/BTM20030_FinalReport_EliLilly_Pfizer_public.pdf) — see the Executive Summary on page 3
+- [Report (PDF, 28 pages)](reports/finance/eli-lilly-pfizer/BTM20030_FinalReport_EliLilly_Pfizer.pdf) — see the Executive Summary on page 3
 - [Supporting workbook (Excel)](reports/finance/eli-lilly-pfizer/BTM20030_EliLilly_Pfizer_Financial_Analysis.xlsx) — FY2016–FY2025 financial statement data, ratio analysis, peer-group comparison, DuPont analysis, valuation multiples, bond rating and CAPM
 
 ### Legal Analysis
